@@ -1,0 +1,200 @@
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+      font-family:Arial, sans-serif;
+      background: #0f172a;
+    }
+
+      /* NAVBAR */
+
+    nav{
+      width:100%;
+      padding:20px 10%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:fixed;
+      top:0;
+      background:#0f172a;
+      z-index:1000;
+      border-bottom:1px solid #1e293b;
+    }
+
+    .logo{
+      font-size:24px;
+      font-weight:bold;
+      color:#38bdf8;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:25px;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:white;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#38bdf8;
+    }
+
+     section{
+      padding:100px 10%;
+      background-color: #0f172a;
+    }
+
+    .section-title{
+      text-align:center;
+      font-size:40px;
+      margin-bottom:50px;
+      color:#38bdf8;
+    }
+
+    /* PROJECTS */
+
+    .projects-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:30px;
+    }
+
+    .project-card{
+      border:2px solid black;
+      background:#1e293b;
+      border-radius:15px;
+      overflow:hidden;
+      transition:0.3s;
+      height:200px;
+      width:450px;
+      box-shadow:0px 0px 20px rgba(0,0,0,0.4);
+    }
+
+    .project-card:hover{
+      transform:translateY(-8px);
+    }
+
+
+    .project-card h2{
+      background-color: #1e293b;
+      text-align: center;
+      color: #38bdf8;
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+
+    .project-card p{
+      background-color: #1e293b;
+      color:#cbd5e1;
+      margin:5px 5px 5px 5px;
+      margin-left: 10px;
+      line-height:1.6;
+      text-align: center;
+    }
+
+    .project-links{
+      display:flex;
+      gap:15px;
+      background: #1e293b;
+    }
+
+    .project-links a{
+      text-decoration:none;
+      padding:10px 18px;
+      border-radius:8px;
+      font-size:14px;
+      font-weight:bold;
+      
+    }
+
+    .live-btn{
+      background:#38bdf8;
+      color:black;
+      margin-top: 20px;
+      margin-left: 50px;
+      
+    }
+
+    .live-btn:hover{
+      background-color: #0f172a ;
+      color: #38bdf8;
+    }
+
+    .github-btn{
+      border:1px solid #38bdf8;
+      color:#38bdf8;
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .github-btn:hover{
+      background-color: #38bdf8;
+      color: #0f172a;
+    }
+
+    </style>
+
+  
+  <!--NAVBAR-->
+
+  <nav>
+    <div class="logo">Kanakpal Singh</div>
+
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="project.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  
+  <!-- PROJECTS -->
+
+  <section id="projects">
+
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects-container">
+
+      <div class="project-card">
+
+          <h2>Basic chatbot</h2>
+
+          <p>
+            Python based chatbot that interacts with users using predefined logic.
+          </p>
+
+          <div class="project-links">
+            <a href="https://www.linkedin.com/posts/kanakpal-singh-2817b937b_completed-my-2nd-internship-task-at-codealpha-ugcPost-7444759778503004161-HuIR?utm_source=share&utm_medium=member_android&rcm=ACoAAF3pvUEBWVykLqVO5Ta9lKPyn65dp62qSME" class="live-btn">Live Demo</a>
+            <a href="https://github.com/Kanakpal-Singh/codealpha_chatbot" class="github-btn">GitHub</a>
+          </div>
+
+      </div>
+
+      <div class="project-card">
+        
+        <h2>Hangman game </h2>
+
+          <p>
+            Text-based Hangman game with user input and logic handling.
+          </p>
+
+          <div class="project-links">
+            <a href="https://www.linkedin.com/posts/kanakpal-singh-2817b937b_codealpha-internship-python-activity-7444753742324989952-66B8?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAAF3pvUEBWVykLqVO5Ta9lKPyn65dp62qSME&utm_campaign=whatsapp" class="live-btn">Live Demo</a>
+            <a href="https://github.com/Kanakpal-Singh/codealpha_hangman_game" class="github-btn">GitHub</a>
+          </div>
+
+        
+
+      </div>
+
+    </div>
+
+  </section>

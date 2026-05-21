@@ -1,0 +1,160 @@
+<style>
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', sans-serif;
+}
+
+body{
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color:white;
+}
+
+nav{
+      width:100%;
+      padding:20px 10%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:fixed;
+      top:0;
+      background:#0f172a;
+      z-index:1000;
+      border-bottom:1px solid #1e293b;
+    }
+
+    .logo{
+      font-size:24px;
+      font-weight:bold;
+      color:#38bdf8;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:25px;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:white;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#38bdf8;
+    }
+
+/* SECTION */
+.contact{
+  padding:80px 8%;
+}
+
+.contact h1{
+  text-align:center;
+  font-size:45px;
+  margin-bottom:50px;
+}
+
+.contact h1 span{
+  color:#8b5cf6;
+}
+
+/* GRID */
+.contact-container{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap:25px;
+}
+
+/* CARD */
+.contact-card{
+  background:#1e293b;
+  padding:25px;
+  border-radius:15px;
+  text-align:center;
+  transition:0.3s;
+  box-shadow:0 5px 20px rgba(0,0,0,0.4);
+}
+
+.contact-card:hover{
+  transform:translateY(-10px);
+}
+
+.contact-card h3{
+  margin-bottom:10px;
+  color:#8b5cf6;
+}
+
+.contact-card p{
+  margin-bottom:15px;
+  color:#94a3b8;
+}
+
+/* BUTTON */
+.contact-card a{
+  display:inline-block;
+  padding:8px 16px;
+  background: linear-gradient(45deg,#8b5cf6,#3b82f6);
+  border-radius:8px;
+  color:white;
+  text-decoration:none;
+  font-size:14px;
+}
+
+.contact-card a:hover{
+  opacity:0.8;
+}
+</style>
+
+ <!-- NAVBAR -->
+
+  <nav>
+    <div class="logo">Kanakpal Singh</div>
+
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="project.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+    <!-- CONTACT -->
+<section class="contact">
+
+  <h1>Contact <span>Me</span></h1>
+
+  <div class="contact-container">
+
+    <!-- EMAIL -->
+    <div class="contact-card">
+      <h3>📧 Email</h3>
+      <a href="mailto:akhiljayara053@gmail.com">Send Mail</a>
+    </div>
+
+    <!-- LINKEDIN -->
+    <div class="contact-card">
+      <h3>💼 LinkedIn</h3>
+      <a href="https://linkedin.com/in/kanakpal-singh-2817b937b" target="_blank">View Profile</a>
+    </div>
+
+    <!-- WHATSAPP -->
+    <div class="contact-card">
+      <h3>📱 WhatsApp</h3>
+      <a href="https://wa.me/917505833475" target="_blank">Message Me</a>
+    </div>
+
+    <!-- INSTAGRAM -->
+    <div class="contact-card">
+      <h3>📸 Instagram</h3>
+
+      <a href="https://instagram.com/akhil_jayara_" target="_blank">Follow Me</a>
+    </div>
+
+  </div>
+
+</section>

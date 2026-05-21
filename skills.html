@@ -1,0 +1,147 @@
+<style>
+   *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+      font-family:Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+   }
+
+   nav{
+      width:100%;
+      padding:20px 10%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:fixed;
+      top:0;
+      background:#0f172a;
+      z-index:1000;
+      border-bottom:1px solid #1e293b;
+    }
+
+    .logo{
+      font-size:24px;
+      font-weight:bold;
+      color:#38bdf8;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:25px;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:white;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#38bdf8;
+    }
+
+    /* SKILLS */
+    .skill-card{
+      display: grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr)) ;
+    }
+
+    .skills-container{
+      /*display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));*/
+      background-color: #1e2b3f;
+      text-align: center;
+      border-radius: 15px;
+      border: 2px solid black;
+      width:360px;
+      height: 230;
+      margin-bottom: 50px;
+      box-shadow:0px 0px 20px rgba(0,0,0,0.4);
+    }
+
+    .skills-container h3{
+      font-size: larger;
+      background: #1e2b3f;
+      color: #38bdf8;
+      padding: 10px;
+      border-radius: 15px;
+    }
+
+    .skill{
+      background-color:#1e2b3f ;
+      height: 10px;
+      padding:30px;
+      text-align: left;
+      transition:0.3s;
+      border-radius: 15px;
+    }
+
+    .skills-container:hover{
+      transform:translateY(-5px);
+    }
+
+    section{
+      padding:100px 10%;
+      background-color: #0f172a;
+    }
+
+    .section-title{
+      text-align:center;
+      font-size:40px;
+      margin-bottom:50px;
+      color:#38bdf8;
+    }
+</style>
+    
+    <!--NAVBAR-->
+
+  <nav>
+    <div class="logo">Kanakpal Singh</div>
+
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="project.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  
+  <!-- SKILLS -->
+
+  <section class="skills">
+
+    <h1 class="section-title"> Skills</h1>
+
+    <div class="skill-card">
+      <div class="skills-container">
+        <h3>Frontend</u></h3>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+      </div>
+
+      <div class="skills-container">
+        <h3>Programming</h3>
+        <div class="skill">Python</div>
+        <div class="skill">c(basics)</div>
+      </div> 
+
+      <div class="skills-container">
+        <h3>Database</h3>
+        <div class="skill">MySql</div>
+      </div>
+
+      <div class="skills-container">
+        <h3>Tools</h3>
+        <div class="skill">VS Code</div>
+        <div class="skill">PyCharm</div>
+        <div class="skill">Git & GitHub</div>
+      </div>
+    </div>
+
+  </section>

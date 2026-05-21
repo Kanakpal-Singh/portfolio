@@ -1,0 +1,129 @@
+<style>
+   *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+      font-family:Arial, sans-serif;
+      background: #0f172a;
+   }
+
+   nav{
+      width:100%;
+      padding:20px 10%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:fixed;
+      top:0;
+      background:#0f172a;
+      z-index:1000;
+      border-bottom:1px solid #1e293b;
+    }
+
+    .logo{
+      font-size:24px;
+      font-weight:bold;
+      color:#38bdf8;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:25px;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:white;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#38bdf8;
+    }
+
+    section{
+      padding:100px 10%;
+      background-color: #0f172a;
+    }
+
+    .section-title{
+      text-align:center;
+      font-size:40px;
+      margin-bottom:50px;
+      color:#38bdf8;
+    }
+
+    /* ABOUT */
+
+    .container{
+      display:flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      padding: 20px;
+    }
+    
+    .paragraph{
+      width: 500px;
+      height:800px;
+    }
+
+    .about p{
+      margin-left:1000px;
+      text-align:center;
+      max-width:800px;
+      margin:auto;
+      line-height:1.8;
+      color:#cbd5e1;
+    }
+
+    .hero-img{
+      flex:1;
+      height: 300px;
+      width: 300px;
+      text-align:center;
+    }
+
+
+    .hero-img img{
+      height: 300px;
+      width:300px;
+      border-radius: 50%;
+      border:5px solid #38bdf8;
+      box-shadow: 0px 0px 30px rgba(2, 5, 6, 0.4);
+    }
+</style>
+
+<!--NAVBAR-->
+
+<nav>
+    <div class="logo">Kanakpal Singh</div>
+
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="project.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!--ABOUT-->
+
+<section class="about" id="about">
+
+    <h2 class="section-title">About Me</h2>
+  <div class="container">
+  <div class="paragraph">
+    <p>Hi, I’m Kanakpal Singh, a passionate Computer Science student and aspiring software developer from Dehradun, India. I enjoy building websites and creating projects that help me improve my technical and problem-solving skills. I have a strong interest in web development and enjoy learning new technologies that help turn ideas into real applications.<br>
+Currently, I’m working with Python, JavaScript, HTML, CSS, and MySQL, while continuously improving my skills through projects and practical learning. My goal is to grow as a developer and build useful digital experiences.</p>
+    </div>
+    
+    <div class="hero-img">
+      <img src="profile.jpeg" alt="profile">
+    </div>
+    </div>
+
+  </section>
